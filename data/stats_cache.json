@@ -1,5 +1,5 @@
 {
-  "league_avg_pts": 23.00065530799476,
+  "league_avg_pts": 23.033419023136247,
   "updated_years": [
     2024,
     2025,
@@ -7,292 +7,292 @@
   ],
   "teams": {
     "KC": {
-      "pts_for_avg": 22.90916239723579,
-      "pts_against_avg": 19.290980579053976,
-      "n_partidos": 49.0,
-      "off_strength": 0.9960221606935187,
-      "def_strength": 0.8387143896873519,
-      "off_strength_epa": 1.070156175902117,
-      "def_strength_epa": 0.7895117023054173
+      "pts_for_avg": 22.860723466764597,
+      "pts_against_avg": 19.485723466764597,
+      "n_partidos": 50.0,
+      "off_strength": 0.9925023915816326,
+      "def_strength": 0.8459761639030612,
+      "off_strength_epa": 1.0643136104270292,
+      "def_strength_epa": 0.795252338070256
     },
     "BAL": {
-      "pts_for_avg": 25.888961700888306,
-      "pts_against_avg": 23.296369108295714,
-      "n_partidos": 48.0,
-      "off_strength": 1.1255749609833772,
-      "def_strength": 1.0128567554420143,
-      "off_strength_epa": 1.2339406076295958,
-      "def_strength_epa": 0.9901904913244415
+      "pts_for_avg": 26.003645711614862,
+      "pts_against_avg": 23.476372984342134,
+      "n_partidos": 49.0,
+      "off_strength": 1.128952922077922,
+      "def_strength": 1.0192309253246752,
+      "off_strength_epa": 1.235031507584584,
+      "def_strength_epa": 1.0008895342441766
     },
     "PHI": {
-      "pts_for_avg": 24.350946172771376,
-      "pts_against_avg": 20.70182336575383,
-      "n_partidos": 51.0,
-      "off_strength": 1.0587066258197988,
-      "def_strength": 0.9000536327570684,
-      "off_strength_epa": 1.0855958083402586,
-      "def_strength_epa": 0.8357507297624988
+      "pts_for_avg": 23.93449162308306,
+      "pts_against_avg": 20.813801967910646,
+      "n_partidos": 52.0,
+      "off_strength": 1.0391202278325122,
+      "def_strength": 0.9036349291871921,
+      "off_strength_epa": 1.0549887833454903,
+      "def_strength_epa": 0.845314912638224
     },
     "GB": {
-      "pts_for_avg": 24.037109849036455,
-      "pts_against_avg": 21.407480219406825,
-      "n_partidos": 48.0,
-      "off_strength": 1.0450619570252608,
-      "def_strength": 0.9307334914047356,
-      "off_strength_epa": 1.1162198049287104,
-      "def_strength_epa": 0.8913431161978164
+      "pts_for_avg": 24.276372984342135,
+      "pts_against_avg": 21.749100257069408,
+      "n_partidos": 49.0,
+      "off_strength": 1.0539630681818182,
+      "def_strength": 0.9442410714285714,
+      "off_strength_epa": 1.133081467962852,
+      "def_strength_epa": 0.9130113849780137
     },
     "ATL": {
-      "pts_for_avg": 21.288537150922473,
-      "pts_against_avg": 24.384690997076316,
-      "n_partidos": 46.0,
-      "off_strength": 0.9255622009831531,
-      "def_strength": 1.0601737502931268,
-      "off_strength_epa": 0.8921245636521801,
-      "def_strength_epa": 1.0947861396080205
+      "pts_for_avg": 21.135858757336184,
+      "pts_against_avg": 24.437745549789007,
+      "n_partidos": 47.0,
+      "off_strength": 0.9176170822102427,
+      "def_strength": 1.0609690869272237,
+      "off_strength_epa": 0.8850148677820562,
+      "def_strength_epa": 1.1003353301748966
     },
     "PIT": {
-      "pts_for_avg": 22.018591330517935,
-      "pts_against_avg": 21.222295034221638,
-      "n_partidos": 48.0,
-      "off_strength": 0.957302782710914,
-      "def_strength": 0.9226821910089238,
-      "off_strength_epa": 0.9364477049229094,
-      "def_strength_epa": 0.8854449054729726
+      "pts_for_avg": 21.785463893433043,
+      "pts_against_avg": 21.33091843888759,
+      "n_partidos": 49.0,
+      "off_strength": 0.9458198051948051,
+      "def_strength": 0.9260856331168831,
+      "off_strength_epa": 0.9170445559087202,
+      "def_strength_epa": 0.8881200882448252
     },
     "BUF": {
-      "pts_for_avg": 28.73691108505208,
-      "pts_against_avg": 21.684279506104712,
-      "n_partidos": 51.0,
-      "off_strength": 1.2493953194048113,
-      "def_strength": 0.9427679001201114,
-      "off_strength_epa": 1.447340234209216,
-      "def_strength_epa": 0.9092434954917806
+      "pts_for_avg": 28.93449162308306,
+      "pts_against_avg": 21.951733002393404,
+      "n_partidos": 52.0,
+      "off_strength": 1.256196120689655,
+      "def_strength": 0.9530384082512314,
+      "off_strength_epa": 1.4619832454224035,
+      "def_strength_epa": 0.9291340349356424
     },
     "ARI": {
-      "pts_for_avg": 21.50950814807488,
-      "pts_against_avg": 26.283093053735254,
+      "pts_for_avg": 21.513217247902215,
+      "pts_against_avg": 26.286802153562594,
       "n_partidos": 47.0,
-      "off_strength": 0.9351693619180679,
-      "def_strength": 1.1427106185361404,
-      "off_strength_epa": 0.9224149940035711,
-      "def_strength_epa": 1.265453046906814
+      "off_strength": 0.9340001684636118,
+      "def_strength": 1.141246209568733,
+      "off_strength_epa": 0.9204641729096006,
+      "def_strength_epa": 1.2624476811787086
     },
     "CHI": {
-      "pts_for_avg": 23.425998737925344,
-      "pts_against_avg": 22.425998737925344,
-      "n_partidos": 48.0,
-      "off_strength": 1.0184926657190825,
-      "def_strength": 0.9750156435816996,
-      "off_strength_epa": 1.0266158478056755,
-      "def_strength_epa": 0.9534734205035321
+      "pts_for_avg": 23.53091843888759,
+      "pts_against_avg": 22.4400093479785,
+      "n_partidos": 49.0,
+      "off_strength": 1.021599025974026,
+      "def_strength": 0.9742370129870129,
+      "off_strength_epa": 1.0295225908146208,
+      "def_strength_epa": 0.9494253517221004
     },
     "TEN": {
-      "pts_for_avg": 18.788537150922473,
-      "pts_against_avg": 27.36546022784555,
-      "n_partidos": 46.0,
-      "off_strength": 0.8168696456396961,
-      "def_strength": 1.1897687201257103,
-      "off_strength_epa": 0.706935209758152,
-      "def_strength_epa": 1.3251940435371568
+      "pts_for_avg": 18.890575738468254,
+      "pts_against_avg": 27.437745549789007,
+      "n_partidos": 47.0,
+      "off_strength": 0.8201377190026954,
+      "def_strength": 1.1912146226415092,
+      "off_strength_epa": 0.7133417630614616,
+      "def_strength_epa": 1.329457666204236
     },
     "CIN": {
-      "pts_for_avg": 25.980844843230162,
-      "pts_against_avg": 25.288537150922473,
-      "n_partidos": 46.0,
-      "off_strength": 1.1295697663970263,
-      "def_strength": 1.0994702895326844,
-      "off_strength_epa": 1.1966619852116902,
-      "def_strength_epa": 1.1858706711130282
+      "pts_for_avg": 26.060387059222972,
+      "pts_against_avg": 25.192462530921084,
+      "n_partidos": 47.0,
+      "off_strength": 1.1314163578167116,
+      "def_strength": 1.0937352594339622,
+      "off_strength_epa": 1.1958207764813698,
+      "def_strength_epa": 1.1753378930546041
     },
     "NE": {
-      "pts_for_avg": 22.607213068713722,
-      "pts_against_avg": 21.535784497285153,
-      "n_partidos": 50.0,
-      "off_strength": 0.982894303052997,
-      "def_strength": 0.9363117793343726,
-      "off_strength_epa": 1.0138168141022785,
-      "def_strength_epa": 0.9456195002447852
+      "pts_for_avg": 22.371938844540658,
+      "pts_against_avg": 21.33685112524241,
+      "n_partidos": 51.0,
+      "off_strength": 0.971281719924812,
+      "def_strength": 0.9263432017543859,
+      "off_strength_epa": 0.9931701786720183,
+      "def_strength_epa": 0.9282942896832278
     },
     "IND": {
-      "pts_for_avg": 23.500075612460932,
-      "pts_against_avg": 25.153921766307086,
-      "n_partidos": 46.0,
-      "off_strength": 1.0217133076331344,
-      "def_strength": 1.093617613475729,
-      "off_strength_epa": 0.9751921291886305,
-      "def_strength_epa": 1.1117939134204293
+      "pts_for_avg": 23.569821021487122,
+      "pts_against_avg": 24.683028568656933,
+      "n_partidos": 47.0,
+      "off_strength": 1.0232879885444743,
+      "def_strength": 1.0716180929919137,
+      "off_strength_epa": 0.9813078479618761,
+      "def_strength_epa": 1.0755263599378142
     },
     "HOU": {
-      "pts_for_avg": 23.232213068713722,
-      "pts_against_avg": 20.21435592585658,
-      "n_partidos": 50.0,
-      "off_strength": 1.010067441888861,
-      "def_strength": 0.8788600000814023,
-      "off_strength_epa": 0.9849072261941707,
-      "def_strength_epa": 0.7759840529609309
+      "pts_for_avg": 23.161412528751182,
+      "pts_against_avg": 20.2491318269968,
+      "n_partidos": 51.0,
+      "off_strength": 1.0055568609022556,
+      "def_strength": 0.8791196741854637,
+      "off_strength_epa": 0.9784497499797409,
+      "def_strength_epa": 0.7809307483683141
     },
     "MIA": {
-      "pts_for_avg": 19.403921766307086,
-      "pts_against_avg": 23.84622945861478,
-      "n_partidos": 46.0,
-      "off_strength": 0.8436247361857777,
-      "def_strength": 1.0367630460653052,
-      "off_strength_epa": 0.7839712191250098,
-      "def_strength_epa": 1.0976446633299366
+      "pts_for_avg": 19.475481398845613,
+      "pts_against_avg": 23.947179512053157,
+      "n_partidos": 47.0,
+      "off_strength": 0.8455315026954178,
+      "def_strength": 1.0396710747978435,
+      "off_strength_epa": 0.7839212988684866,
+      "def_strength_epa": 1.0990755921324455
     },
     "JAX": {
-      "pts_for_avg": 24.32082890279186,
-      "pts_against_avg": 21.698187393357895,
-      "n_partidos": 47.0,
-      "off_strength": 1.0573972166061818,
-      "def_strength": 0.9433725736421023,
-      "off_strength_epa": 1.0865215155112726,
-      "def_strength_epa": 0.9090256979236755
+      "pts_for_avg": 24.374083595163285,
+      "pts_against_avg": 21.46667618775588,
+      "n_partidos": 48.0,
+      "off_strength": 1.0582051917989417,
+      "def_strength": 0.9319795800264551,
+      "off_strength_epa": 1.0858727139047022,
+      "def_strength_epa": 0.8884144131859049
     },
     "NO": {
-      "pts_for_avg": 19.730844843230162,
-      "pts_against_avg": 23.61546022784555,
-      "n_partidos": 46.0,
-      "off_strength": 0.8578383780383836,
-      "def_strength": 1.0267298871105246,
-      "off_strength_epa": 0.7891510358507976,
-      "def_strength_epa": 1.0263270914008655
+      "pts_for_avg": 20.02265121016637,
+      "pts_against_avg": 24.15472668186448,
+      "n_partidos": 47.0,
+      "off_strength": 0.8692869777628033,
+      "def_strength": 1.0486817722371968,
+      "off_strength_epa": 0.8018715558222979,
+      "def_strength_epa": 1.0626183589822369
     },
     "CAR": {
-      "pts_for_avg": 21.32082890279186,
-      "pts_against_avg": 26.50950814807488,
-      "n_partidos": 47.0,
-      "off_strength": 0.9269661501940334,
-      "def_strength": 1.152554472604982,
-      "off_strength_epa": 0.9017584249247541,
-      "def_strength_epa": 1.2926986913888863
+      "pts_for_avg": 21.892602113681804,
+      "pts_against_avg": 26.670379891459582,
+      "n_partidos": 48.0,
+      "off_strength": 0.95047123015873,
+      "def_strength": 1.1578993055555555,
+      "off_strength_epa": 0.9354498730755756,
+      "def_strength_epa": 1.2987300131832098
     },
     "NYG": {
-      "pts_for_avg": 20.673152535537856,
-      "pts_against_avg": 24.403921766307086,
-      "n_partidos": 46.0,
-      "off_strength": 0.8988071104370713,
-      "def_strength": 1.0610098468726918,
-      "off_strength_epa": 0.8547553295782117,
-      "def_strength_epa": 1.135436984620954
+      "pts_for_avg": 20.475481398845616,
+      "pts_against_avg": 24.664160644128632,
+      "n_partidos": 47.0,
+      "off_strength": 0.8889466812668465,
+      "def_strength": 1.0707989386792454,
+      "off_strength_epa": 0.8408704497089552,
+      "def_strength_epa": 1.1517613465998033
     },
     "MIN": {
-      "pts_for_avg": 22.01894211033903,
-      "pts_against_avg": 19.283093053735254,
-      "n_partidos": 47.0,
-      "off_strength": 0.957318033572961,
-      "def_strength": 0.8383714635744607,
-      "off_strength_epa": 0.8986564783329158,
-      "def_strength_epa": 0.7265203655920104
+      "pts_for_avg": 21.800009521089212,
+      "pts_against_avg": 19.09630581738551,
+      "n_partidos": 48.0,
+      "off_strength": 0.9464513062169312,
+      "def_strength": 0.8290695271164021,
+      "off_strength_epa": 0.8833826344747215,
+      "def_strength_epa": 0.7116921922999376
     },
     "LAC": {
-      "pts_for_avg": 20.611183923110527,
-      "pts_against_avg": 21.259332071258676,
-      "n_partidos": 48.0,
-      "off_strength": 0.8961128997027454,
-      "def_strength": 0.9242924510880862,
-      "off_strength_epa": 0.851870475295285,
-      "def_strength_epa": 0.8741089461943615
+      "pts_for_avg": 20.985463893433042,
+      "pts_against_avg": 21.20364571161486,
+      "n_partidos": 49.0,
+      "off_strength": 0.9110876623376623,
+      "def_strength": 0.9205600649350648,
+      "off_strength_epa": 0.8716731268171787,
+      "def_strength_epa": 0.8671852815505705
     },
     "LV": {
-      "pts_for_avg": 18.826998689384013,
-      "pts_against_avg": 25.84622945861478,
-      "n_partidos": 46.0,
-      "off_strength": 0.8185418387988262,
-      "def_strength": 1.123717090340071,
-      "off_strength_epa": 0.6966256751554216,
-      "def_strength_epa": 1.1935831129564616
+      "pts_for_avg": 18.815104040355045,
+      "pts_against_avg": 26.135858757336177,
+      "n_partidos": 47.0,
+      "off_strength": 0.8168611017520215,
+      "def_strength": 1.1346929750673853,
+      "off_strength_epa": 0.6936813749732735,
+      "def_strength_epa": 1.212277876638449
     },
     "SEA": {
-      "pts_for_avg": 24.963707851781244,
-      "pts_against_avg": 19.072798760872153,
-      "n_partidos": 49.0,
-      "off_strength": 1.0853476789030507,
-      "def_strength": 0.8292284939482865,
-      "off_strength_epa": 1.0730789961729879,
-      "def_strength_epa": 0.7250822072405467
+      "pts_for_avg": 25.200009181050312,
+      "pts_against_avg": 18.91429489533603,
+      "n_partidos": 50.0,
+      "off_strength": 1.0940628985969387,
+      "def_strength": 0.8211674904336737,
+      "off_strength_epa": 1.0877594809476245,
+      "def_strength_epa": 0.7145502893510471
     },
     "DEN": {
-      "pts_for_avg": 23.50916239723579,
-      "pts_against_avg": 19.60007148814488,
-      "n_partidos": 49.0,
-      "off_strength": 1.0221083739759484,
-      "def_strength": 0.852152741984361,
-      "off_strength_epa": 1.0410112824186661,
-      "def_strength_epa": 0.7399922932927375
+      "pts_for_avg": 23.52143775247888,
+      "pts_against_avg": 19.64643775247888,
+      "n_partidos": 50.0,
+      "off_strength": 1.0211874202806122,
+      "def_strength": 0.8529536033163264,
+      "off_strength_epa": 1.0387501827033756,
+      "def_strength_epa": 0.7380664688896706
     },
     "CLE": {
-      "pts_for_avg": 17.36546022784555,
-      "pts_against_avg": 23.038537150922473,
-      "n_partidos": 46.0,
-      "off_strength": 0.754998498751882,
-      "def_strength": 1.0016469897235731,
-      "off_strength_epa": 0.6245527730114323,
-      "def_strength_epa": 0.9340599064127808
+      "pts_for_avg": 17.550953096958818,
+      "pts_against_avg": 22.852839889411648,
+      "n_partidos": 47.0,
+      "off_strength": 0.7619777628032344,
+      "def_strength": 0.9921601246630727,
+      "off_strength_epa": 0.6348487046974822,
+      "def_strength_epa": 0.9271577841982884
     },
     "DAL": {
-      "pts_for_avg": 25.358564751848462,
-      "pts_against_avg": 28.377432676376763,
+      "pts_for_avg": 25.362273851675802,
+      "pts_against_avg": 28.381141776204103,
       "n_partidos": 47.0,
-      "off_strength": 1.1025148810883716,
-      "def_strength": 1.2337662686729234,
-      "off_strength_epa": 1.1274741937876338,
-      "def_strength_epa": 1.4529442863326238
+      "off_strength": 1.1011076482479785,
+      "def_strength": 1.2321723382749326,
+      "off_strength_epa": 1.1256694062161732,
+      "def_strength_epa": 1.4493429846166004
     },
     "TB": {
-      "pts_for_avg": 24.584979846188084,
-      "pts_against_avg": 22.94347041222582,
-      "n_partidos": 47.0,
-      "off_strength": 1.06888171301983,
-      "def_strength": 0.99751377102073,
-      "off_strength_epa": 1.091773162235465,
-      "def_strength_epa": 0.9772177034906389
+      "pts_for_avg": 24.744453965533655,
+      "pts_against_avg": 23.114824335904025,
+      "n_partidos": 48.0,
+      "off_strength": 1.0742848875661375,
+      "def_strength": 1.003534226190476,
+      "off_strength_epa": 1.1002187914404207,
+      "def_strength_epa": 0.981061147804842
     },
     "WAS": {
-      "pts_for_avg": 24.272798760872153,
-      "pts_against_avg": 24.963707851781244,
-      "n_partidos": 49.0,
-      "off_strength": 1.055309009062677,
-      "def_strength": 1.0853476789030507,
-      "off_strength_epa": 1.113291090961146,
-      "def_strength_epa": 1.1715653825028327
+      "pts_for_avg": 24.235723466764597,
+      "pts_against_avg": 24.860723466764597,
+      "n_partidos": 50.0,
+      "off_strength": 1.052198262117347,
+      "def_strength": 1.0793327487244897,
+      "off_strength_epa": 1.1119986457079476,
+      "def_strength_epa": 1.1591436222366835
     },
     "DET": {
-      "pts_for_avg": 29.377432676376763,
-      "pts_against_avg": 22.81139494052771,
-      "n_partidos": 47.0,
-      "off_strength": 1.2772432908103062,
-      "def_strength": 0.9917715228139059,
-      "off_strength_epa": 1.4645141397224133,
-      "def_strength_epa": 0.9693074910288073
+      "pts_for_avg": 29.411120632200323,
+      "pts_against_avg": 22.83704655812625,
+      "n_partidos": 48.0,
+      "off_strength": 1.2768890542328042,
+      "def_strength": 0.9914744543650794,
+      "off_strength_epa": 1.4675338274566871,
+      "def_strength_epa": 0.9732062400540433
     },
     "LA": {
-      "pts_for_avg": 25.210595295578393,
-      "pts_against_avg": 21.105332137683657,
-      "n_partidos": 51.0,
-      "off_strength": 1.0960816097624613,
-      "def_strength": 0.9175969925668896,
-      "off_strength_epa": 1.1887873552156552,
-      "def_strength_epa": 0.868742887276175
+      "pts_for_avg": 24.986215761014094,
+      "pts_against_avg": 21.210353692048578,
+      "n_partidos": 52.0,
+      "off_strength": 1.08478101908867,
+      "def_strength": 0.9208512931034483,
+      "off_strength_epa": 1.172233895915469,
+      "def_strength_epa": 0.8773562116235126
     },
     "SF": {
-      "pts_for_avg": 25.222295034221638,
-      "pts_against_avg": 23.166739478666084,
-      "n_partidos": 48.0,
-      "off_strength": 1.0965902795584552,
-      "def_strength": 1.007220845164946,
-      "off_strength_epa": 1.227721085002495,
-      "def_strength_epa": 1.039221771792687
+      "pts_for_avg": 25.258191166160316,
+      "pts_against_avg": 22.967282075251227,
+      "n_partidos": 49.0,
+      "off_strength": 1.0965888798701298,
+      "def_strength": 0.9971286525974026,
+      "off_strength_epa": 1.2309331580699105,
+      "def_strength_epa": 1.0233214850020138
     },
     "NYJ": {
-      "pts_for_avg": 19.61546022784555,
-      "pts_against_avg": 25.673152535537856,
-      "n_partidos": 46.0,
-      "off_strength": 0.8528217985609934,
-      "def_strength": 1.1161922211239854,
-      "off_strength_epa": 0.7930864597913533,
-      "def_strength_epa": 1.2219910300609929
+      "pts_for_avg": 19.664160644128632,
+      "pts_against_avg": 25.645292719600327,
+      "n_partidos": 47.0,
+      "off_strength": 0.8537230458221025,
+      "def_strength": 1.1133949629380053,
+      "off_strength_epa": 0.7901210276792775,
+      "def_strength_epa": 1.214695444848024
     }
   },
   "market_lines": [
@@ -6421,7 +6421,7 @@
       "week": 14,
       "home_team": "CAR",
       "away_team": "NO",
-      "spread_line": 5.5,
+      "spread_line": 6.0,
       "total_line": 45.5
     },
     {
@@ -6429,16 +6429,16 @@
       "week": 14,
       "home_team": "CLE",
       "away_team": "ATL",
-      "spread_line": 4.5,
-      "total_line": 35.5
+      "spread_line": 3.5,
+      "total_line": 37.5
     },
     {
       "season": 2026,
       "week": 14,
       "home_team": "DET",
       "away_team": "TEN",
-      "spread_line": 7.5,
-      "total_line": 54.5
+      "spread_line": 9.5,
+      "total_line": 53.5
     },
     {
       "season": 2026,
@@ -6446,7 +6446,7 @@
       "home_team": "MIA",
       "away_team": "CHI",
       "spread_line": -16.5,
-      "total_line": 43.5
+      "total_line": 39.5
     },
     {
       "season": 2026,
@@ -6454,7 +6454,7 @@
       "home_team": "NYJ",
       "away_team": "DEN",
       "spread_line": -3.0,
-      "total_line": 42.5
+      "total_line": 43.5
     },
     {
       "season": 2026,
@@ -6469,7 +6469,7 @@
       "week": 14,
       "home_team": "WAS",
       "away_team": "HOU",
-      "spread_line": -2.5,
+      "spread_line": -3.0,
       "total_line": 44.5
     },
     {
@@ -6486,22 +6486,22 @@
       "home_team": "CIN",
       "away_team": "KC",
       "spread_line": -2.5,
-      "total_line": 47.5
+      "total_line": 49.5
     },
     {
       "season": 2026,
       "week": 14,
       "home_team": "SEA",
       "away_team": "NYG",
-      "spread_line": 7.0,
-      "total_line": 40.5
+      "spread_line": 9.5,
+      "total_line": 39.5
     },
     {
       "season": 2026,
       "week": 14,
       "home_team": "SF",
       "away_team": "LA",
-      "spread_line": 5.5,
+      "spread_line": 4.5,
       "total_line": 46.5
     },
     {
@@ -6510,30 +6510,30 @@
       "home_team": "GB",
       "away_team": "BUF",
       "spread_line": -2.5,
-      "total_line": 49.5
+      "total_line": 51.5
     },
     {
       "season": 2026,
       "week": 14,
       "home_team": "JAX",
       "away_team": "PIT",
-      "spread_line": 6.5,
-      "total_line": 39.5
+      "spread_line": 5.5,
+      "total_line": 37.5
     },
     {
       "season": 2026,
       "week": 15,
       "home_team": "LAC",
       "away_team": "SF",
-      "spread_line": -13.5,
-      "total_line": 46.5
+      "spread_line": -10.5,
+      "total_line": 50.5
     },
     {
       "season": 2026,
       "week": 15,
       "home_team": "PHI",
       "away_team": "SEA",
-      "spread_line": -7.5,
+      "spread_line": -11.5,
       "total_line": 39.5
     },
     {
@@ -6541,8 +6541,8 @@
       "week": 15,
       "home_team": "BUF",
       "away_team": "CHI",
-      "spread_line": 1.5,
-      "total_line": 52.5
+      "spread_line": 3.0,
+      "total_line": 56.5
     },
     {
       "season": 2026,
@@ -6550,31 +6550,31 @@
       "home_team": "CAR",
       "away_team": "CIN",
       "spread_line": -3.5,
-      "total_line": 50.5
+      "total_line": 55.5
     },
     {
       "season": 2026,
       "week": 15,
       "home_team": "GB",
       "away_team": "MIA",
-      "spread_line": 14.5,
-      "total_line": 43.5
+      "spread_line": 13.5,
+      "total_line": 42.5
     },
     {
       "season": 2026,
       "week": 15,
       "home_team": "HOU",
       "away_team": "JAX",
-      "spread_line": -1.5,
-      "total_line": 47.5
+      "spread_line": 3.5,
+      "total_line": 42.5
     },
     {
       "season": 2026,
       "week": 15,
       "home_team": "NYG",
       "away_team": "CLE",
-      "spread_line": 2.5,
-      "total_line": 40.5
+      "spread_line": 3.0,
+      "total_line": 41.5
     },
     {
       "season": 2026,
@@ -6582,14 +6582,14 @@
       "home_team": "PIT",
       "away_team": "BAL",
       "spread_line": 2.5,
-      "total_line": 40.5
+      "total_line": 38.5
     },
     {
       "season": 2026,
       "week": 15,
       "home_team": "TB",
       "away_team": "NO",
-      "spread_line": 6.0,
+      "spread_line": 6.5,
       "total_line": 42.5
     },
     {
@@ -6597,8 +6597,8 @@
       "week": 15,
       "home_team": "TEN",
       "away_team": "IND",
-      "spread_line": 2.5,
-      "total_line": 46.5
+      "spread_line": 1.5,
+      "total_line": 48.5
     },
     {
       "season": 2026,
@@ -6606,22 +6606,22 @@
       "home_team": "WAS",
       "away_team": "ATL",
       "spread_line": 5.5,
-      "total_line": 42.5
+      "total_line": 41.5
     },
     {
       "season": 2026,
       "week": 15,
       "home_team": "ARI",
       "away_team": "NYJ",
-      "spread_line": -3.0,
-      "total_line": 45.5
+      "spread_line": -4.5,
+      "total_line": 43.5
     },
     {
       "season": 2026,
       "week": 15,
       "home_team": "LA",
       "away_team": "DAL",
-      "spread_line": 6.5,
+      "spread_line": 3.5,
       "total_line": 51.5
     },
     {
@@ -6629,15 +6629,15 @@
       "week": 15,
       "home_team": "LV",
       "away_team": "DEN",
-      "spread_line": -3.5,
-      "total_line": 43.5
+      "spread_line": -6.5,
+      "total_line": 45.5
     },
     {
       "season": 2026,
       "week": 15,
       "home_team": "MIN",
       "away_team": "DET",
-      "spread_line": 2.5,
+      "spread_line": 4.5,
       "total_line": 45.5
     },
     {
@@ -6645,8 +6645,136 @@
       "week": 15,
       "home_team": "KC",
       "away_team": "NE",
-      "spread_line": 9.5,
+      "spread_line": 10.5,
+      "total_line": 38.5
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "home_team": "PHI",
+      "away_team": "HOU",
+      "spread_line": -6.5,
+      "total_line": 41.5
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "home_team": "CHI",
+      "away_team": "GB",
+      "spread_line": 4.5,
+      "total_line": 49.5
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "home_team": "DEN",
+      "away_team": "BUF",
+      "spread_line": -2.5,
+      "total_line": 48.5
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "home_team": "SEA",
+      "away_team": "LA",
+      "spread_line": 4.5,
+      "total_line": 40.5
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "home_team": "ATL",
+      "away_team": "TB",
+      "spread_line": -3.5,
+      "total_line": 43.5
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "home_team": "BAL",
+      "away_team": "CLE",
+      "spread_line": 2.5,
       "total_line": 42.5
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "home_team": "IND",
+      "away_team": "CIN",
+      "spread_line": -7.5,
+      "total_line": 51.5
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "home_team": "MIA",
+      "away_team": "LAC",
+      "spread_line": -3.5,
+      "total_line": 41.5
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "home_team": "MIN",
+      "away_team": "WAS",
+      "spread_line": 6.5,
+      "total_line": 43.5
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "home_team": "NO",
+      "away_team": "ARI",
+      "spread_line": 3.5,
+      "total_line": 43.5
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "home_team": "NYJ",
+      "away_team": "NE",
+      "spread_line": 2.5,
+      "total_line": 41.5
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "home_team": "PIT",
+      "away_team": "CAR",
+      "spread_line": 1.5,
+      "total_line": 43.5
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "home_team": "LV",
+      "away_team": "TEN",
+      "spread_line": 2.5,
+      "total_line": 49.5
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "home_team": "KC",
+      "away_team": "SF",
+      "spread_line": -2.5,
+      "total_line": 48.5
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "home_team": "DAL",
+      "away_team": "JAX",
+      "spread_line": -3.5,
+      "total_line": 54.5
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "home_team": "DET",
+      "away_team": "NYG",
+      "spread_line": 6.5,
+      "total_line": 49.5
     }
   ],
   "last10_games": {
@@ -6745,6 +6873,15 @@
     "ATL": [
       {
         "season": 2026,
+        "week": 14,
+        "opponent": "CLE",
+        "home_away": "visitante",
+        "team_score": 13.0,
+        "opp_score": 27.0,
+        "result": "L"
+      },
+      {
+        "season": 2026,
         "week": 13,
         "opponent": "DET",
         "home_away": "local",
@@ -6823,18 +6960,18 @@
         "team_score": 45.0,
         "opp_score": 24.0,
         "result": "W"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "GB",
-        "home_away": "visitante",
-        "team_score": 35.0,
-        "opp_score": 14.0,
-        "result": "W"
       }
     ],
     "BAL": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "TB",
+        "home_away": "local",
+        "team_score": 32.0,
+        "opp_score": 33.0,
+        "result": "L"
+      },
       {
         "season": 2026,
         "week": 12,
@@ -6915,18 +7052,18 @@
         "team_score": 24.0,
         "opp_score": 18.0,
         "result": "W"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "DAL",
-        "home_away": "visitante",
-        "team_score": 34.0,
-        "opp_score": 31.0,
-        "result": "W"
       }
     ],
     "BUF": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "GB",
+        "home_away": "visitante",
+        "team_score": 40.0,
+        "opp_score": 37.0,
+        "result": "W"
+      },
       {
         "season": 2026,
         "week": 13,
@@ -7007,18 +7144,18 @@
         "team_score": 26.0,
         "opp_score": 29.0,
         "result": "L"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "LAC",
-        "home_away": "local",
-        "team_score": 24.0,
-        "opp_score": 16.0,
-        "result": "W"
       }
     ],
     "CAR": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "NO",
+        "home_away": "local",
+        "team_score": 52.0,
+        "opp_score": 35.0,
+        "result": "W"
+      },
       {
         "season": 2026,
         "week": 13,
@@ -7099,18 +7236,18 @@
         "team_score": 32.0,
         "opp_score": 26.0,
         "result": "W"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "CLE",
-        "home_away": "visitante",
-        "team_score": 18.0,
-        "opp_score": 21.0,
-        "result": "L"
       }
     ],
     "CHI": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "MIA",
+        "home_away": "visitante",
+        "team_score": 29.0,
+        "opp_score": 23.0,
+        "result": "W"
+      },
       {
         "season": 2026,
         "week": 13,
@@ -7191,18 +7328,18 @@
         "team_score": 23.0,
         "opp_score": 12.0,
         "result": "W"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "PHI",
-        "home_away": "local",
-        "team_score": 27.0,
-        "opp_score": 7.0,
-        "result": "W"
       }
     ],
     "CIN": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "KC",
+        "home_away": "local",
+        "team_score": 30.0,
+        "opp_score": 20.0,
+        "result": "W"
+      },
       {
         "season": 2026,
         "week": 13,
@@ -7283,18 +7420,18 @@
         "team_score": 17.0,
         "opp_score": 22.0,
         "result": "L"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "PIT",
-        "home_away": "visitante",
-        "team_score": 27.0,
-        "opp_score": 30.0,
-        "result": "L"
       }
     ],
     "CLE": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "ATL",
+        "home_away": "local",
+        "team_score": 27.0,
+        "opp_score": 13.0,
+        "result": "W"
+      },
       {
         "season": 2026,
         "week": 13,
@@ -7374,15 +7511,6 @@
         "home_away": "local",
         "team_score": 27.0,
         "opp_score": 24.0,
-        "result": "W"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "CAR",
-        "home_away": "local",
-        "team_score": 21.0,
-        "opp_score": 18.0,
         "result": "W"
       }
     ],
@@ -7481,6 +7609,15 @@
     "DEN": [
       {
         "season": 2026,
+        "week": 14,
+        "opponent": "NYJ",
+        "home_away": "visitante",
+        "team_score": 24.0,
+        "opp_score": 22.0,
+        "result": "W"
+      },
+      {
+        "season": 2026,
         "week": 13,
         "opponent": "MIA",
         "home_away": "local",
@@ -7559,18 +7696,18 @@
         "team_score": 14.0,
         "opp_score": 24.0,
         "result": "L"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "LA",
-        "home_away": "local",
-        "team_score": 30.0,
-        "opp_score": 26.0,
-        "result": "W"
       }
     ],
     "DET": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "TEN",
+        "home_away": "local",
+        "team_score": 31.0,
+        "opp_score": 24.0,
+        "result": "W"
+      },
       {
         "season": 2026,
         "week": 13,
@@ -7651,18 +7788,18 @@
         "team_score": 26.0,
         "opp_score": 32.0,
         "result": "L"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "NYJ",
-        "home_away": "local",
-        "team_score": 31.0,
-        "opp_score": 24.0,
-        "result": "W"
       }
     ],
     "GB": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "BUF",
+        "home_away": "local",
+        "team_score": 37.0,
+        "opp_score": 40.0,
+        "result": "L"
+      },
       {
         "season": 2026,
         "week": 13,
@@ -7743,18 +7880,18 @@
         "team_score": 17.0,
         "opp_score": 14.0,
         "result": "W"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "ATL",
-        "home_away": "local",
-        "team_score": 14.0,
-        "opp_score": 35.0,
-        "result": "L"
       }
     ],
     "HOU": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "WAS",
+        "home_away": "visitante",
+        "team_score": 19.0,
+        "opp_score": 22.0,
+        "result": "L"
+      },
       {
         "season": 2026,
         "week": 13,
@@ -7835,18 +7972,18 @@
         "team_score": 30.0,
         "opp_score": 34.0,
         "result": "L"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "IND",
-        "home_away": "visitante",
-        "team_score": 17.0,
-        "opp_score": 19.0,
-        "result": "L"
       }
     ],
     "IND": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "PHI",
+        "home_away": "visitante",
+        "team_score": 27.0,
+        "opp_score": 0.0,
+        "result": "W"
+      },
       {
         "season": 2026,
         "week": 12,
@@ -7927,18 +8064,18 @@
         "team_score": 30.0,
         "opp_score": 13.0,
         "result": "W"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "HOU",
-        "home_away": "local",
-        "team_score": 19.0,
-        "opp_score": 17.0,
-        "result": "W"
       }
     ],
     "JAX": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "PIT",
+        "home_away": "local",
+        "team_score": 27.0,
+        "opp_score": 9.0,
+        "result": "W"
+      },
       {
         "season": 2026,
         "week": 13,
@@ -8019,18 +8156,18 @@
         "team_score": 22.0,
         "opp_score": 17.0,
         "result": "W"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "NE",
-        "home_away": "local",
-        "team_score": 35.0,
-        "opp_score": 6.0,
-        "result": "W"
       }
     ],
     "KC": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "CIN",
+        "home_away": "visitante",
+        "team_score": 20.0,
+        "opp_score": 30.0,
+        "result": "L"
+      },
       {
         "season": 2026,
         "week": 13,
@@ -8111,18 +8248,18 @@
         "team_score": 30.0,
         "opp_score": 27.0,
         "result": "W"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "MIA",
-        "home_away": "visitante",
-        "team_score": 24.0,
-        "opp_score": 10.0,
-        "result": "W"
       }
     ],
     "LA": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "SF",
+        "home_away": "visitante",
+        "team_score": 12.0,
+        "opp_score": 27.0,
+        "result": "L"
+      },
       {
         "season": 2026,
         "week": 13,
@@ -8203,18 +8340,18 @@
         "team_score": 24.0,
         "opp_score": 20.0,
         "result": "W"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "DEN",
-        "home_away": "visitante",
-        "team_score": 26.0,
-        "opp_score": 30.0,
-        "result": "L"
       }
     ],
     "LAC": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "LV",
+        "home_away": "visitante",
+        "team_score": 41.0,
+        "opp_score": 18.0,
+        "result": "W"
+      },
       {
         "season": 2026,
         "week": 13,
@@ -8295,18 +8432,18 @@
         "team_score": 23.0,
         "opp_score": 30.0,
         "result": "L"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "BUF",
-        "home_away": "visitante",
-        "team_score": 16.0,
-        "opp_score": 24.0,
-        "result": "L"
       }
     ],
     "LV": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "LAC",
+        "home_away": "local",
+        "team_score": 18.0,
+        "opp_score": 41.0,
+        "result": "L"
+      },
       {
         "season": 2026,
         "week": 12,
@@ -8387,18 +8524,18 @@
         "team_score": 27.0,
         "opp_score": 30.0,
         "result": "L"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "NO",
-        "home_away": "visitante",
-        "team_score": 35.0,
-        "opp_score": 27.0,
-        "result": "W"
       }
     ],
     "MIA": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "CHI",
+        "home_away": "local",
+        "team_score": 23.0,
+        "opp_score": 29.0,
+        "result": "L"
+      },
       {
         "season": 2026,
         "week": 13,
@@ -8479,18 +8616,18 @@
         "team_score": 10.0,
         "opp_score": 15.0,
         "result": "L"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "KC",
-        "home_away": "local",
-        "team_score": 10.0,
-        "opp_score": 24.0,
-        "result": "L"
       }
     ],
     "MIN": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "NE",
+        "home_away": "visitante",
+        "team_score": 10.0,
+        "opp_score": 9.0,
+        "result": "W"
+      },
       {
         "season": 2026,
         "week": 13,
@@ -8571,18 +8708,18 @@
         "team_score": 15.0,
         "opp_score": 10.0,
         "result": "W"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "TB",
-        "home_away": "visitante",
-        "team_score": 23.0,
-        "opp_score": 16.0,
-        "result": "W"
       }
     ],
     "NE": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "MIN",
+        "home_away": "local",
+        "team_score": 9.0,
+        "opp_score": 10.0,
+        "result": "L"
+      },
       {
         "season": 2026,
         "week": 13,
@@ -8663,18 +8800,18 @@
         "team_score": 29.0,
         "opp_score": 26.0,
         "result": "W"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "JAX",
-        "home_away": "visitante",
-        "team_score": 6.0,
-        "opp_score": 35.0,
-        "result": "L"
       }
     ],
     "NO": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "CAR",
+        "home_away": "visitante",
+        "team_score": 35.0,
+        "opp_score": 52.0,
+        "result": "L"
+      },
       {
         "season": 2026,
         "week": 13,
@@ -8755,18 +8892,18 @@
         "team_score": 24.0,
         "opp_score": 45.0,
         "result": "L"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "LV",
-        "home_away": "local",
-        "team_score": 27.0,
-        "opp_score": 35.0,
-        "result": "L"
       }
     ],
     "NYG": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "SEA",
+        "home_away": "visitante",
+        "team_score": 10.0,
+        "opp_score": 38.0,
+        "result": "L"
+      },
       {
         "season": 2026,
         "week": 13,
@@ -8847,18 +8984,18 @@
         "team_score": 36.0,
         "opp_score": 24.0,
         "result": "W"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "TEN",
-        "home_away": "local",
-        "team_score": 12.0,
-        "opp_score": 7.0,
-        "result": "W"
       }
     ],
     "NYJ": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "DEN",
+        "home_away": "local",
+        "team_score": 22.0,
+        "opp_score": 24.0,
+        "result": "L"
+      },
       {
         "season": 2026,
         "week": 12,
@@ -8939,18 +9076,18 @@
         "team_score": 12.0,
         "opp_score": 23.0,
         "result": "L"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "DET",
-        "home_away": "visitante",
-        "team_score": 24.0,
-        "opp_score": 31.0,
-        "result": "L"
       }
     ],
     "PHI": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "IND",
+        "home_away": "local",
+        "team_score": 0.0,
+        "opp_score": 27.0,
+        "result": "L"
+      },
       {
         "season": 2026,
         "week": 13,
@@ -9031,18 +9168,18 @@
         "team_score": 20.0,
         "opp_score": 24.0,
         "result": "L"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "CHI",
-        "home_away": "visitante",
-        "team_score": 7.0,
-        "opp_score": 27.0,
-        "result": "L"
       }
     ],
     "PIT": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "JAX",
+        "home_away": "visitante",
+        "team_score": 9.0,
+        "opp_score": 27.0,
+        "result": "L"
+      },
       {
         "season": 2026,
         "week": 13,
@@ -9123,18 +9260,18 @@
         "team_score": 24.0,
         "opp_score": 27.0,
         "result": "L"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "CIN",
-        "home_away": "local",
-        "team_score": 30.0,
-        "opp_score": 27.0,
-        "result": "W"
       }
     ],
     "SEA": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "NYG",
+        "home_away": "local",
+        "team_score": 38.0,
+        "opp_score": 10.0,
+        "result": "W"
+      },
       {
         "season": 2026,
         "week": 13,
@@ -9215,18 +9352,18 @@
         "team_score": 30.0,
         "opp_score": 23.0,
         "result": "W"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "WAS",
-        "home_away": "visitante",
-        "team_score": 31.0,
-        "opp_score": 33.0,
-        "result": "L"
       }
     ],
     "SF": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "LA",
+        "home_away": "local",
+        "team_score": 27.0,
+        "opp_score": 12.0,
+        "result": "W"
+      },
       {
         "season": 2026,
         "week": 13,
@@ -9307,18 +9444,18 @@
         "team_score": 24.0,
         "opp_score": 14.0,
         "result": "W"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "ARI",
-        "home_away": "local",
-        "team_score": 36.0,
-        "opp_score": 30.0,
-        "result": "W"
       }
     ],
     "TB": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "BAL",
+        "home_away": "visitante",
+        "team_score": 33.0,
+        "opp_score": 32.0,
+        "result": "W"
+      },
       {
         "season": 2026,
         "week": 13,
@@ -9399,18 +9536,18 @@
         "team_score": 14.0,
         "opp_score": 17.0,
         "result": "L"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "MIN",
-        "home_away": "local",
-        "team_score": 16.0,
-        "opp_score": 23.0,
-        "result": "L"
       }
     ],
     "TEN": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "DET",
+        "home_away": "visitante",
+        "team_score": 24.0,
+        "opp_score": 31.0,
+        "result": "L"
+      },
       {
         "season": 2026,
         "week": 13,
@@ -9491,18 +9628,18 @@
         "team_score": 18.0,
         "opp_score": 24.0,
         "result": "L"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "NYG",
-        "home_away": "visitante",
-        "team_score": 7.0,
-        "opp_score": 12.0,
-        "result": "L"
       }
     ],
     "WAS": [
+      {
+        "season": 2026,
+        "week": 14,
+        "opponent": "HOU",
+        "home_away": "local",
+        "team_score": 22.0,
+        "opp_score": 19.0,
+        "result": "W"
+      },
       {
         "season": 2026,
         "week": 13,
@@ -9583,15 +9720,6 @@
         "team_score": 13.0,
         "opp_score": 30.0,
         "result": "L"
-      },
-      {
-        "season": 2026,
-        "week": 3,
-        "opponent": "SEA",
-        "home_away": "local",
-        "team_score": 33.0,
-        "opp_score": 31.0,
-        "result": "W"
       }
     ]
   }
